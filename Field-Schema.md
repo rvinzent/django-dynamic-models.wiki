@@ -47,6 +47,17 @@ camry = Car.objects.create(
 assert Car.objects.count() == 1
 ```
 
+### Data Types
+Currently, only basic data types are supported.
+| Data Type | Django Field |
+|:---------:|:--------------:|
+| character | `CharField`    |
+| text      | `TextField`    |
+| integer   | `IntegerField` |
+| float     | `FloatField`   |
+| boolean   | `BooleanField` |
+| date      | `DateTimeField`|
+
 ### Reference
 
 #### Properties
@@ -55,7 +66,7 @@ assert Car.objects.count() == 1
 The name of the field on the model. The `name` must be unique with the `model_schema` and has a max_length of 63.
 
 ##### `data_type: str`
-Data type of the generated database table. Valid data types can be read at any time by using the `get_data_types()` method. See Supported Data Types for a complete list of options. The `data_type` field is not currently editable.
+Data type of the generated database table. Valid data types can be read at any time by using the `get_data_types()` method. See `Data Types` for a complete list of options. The `data_type` field is not currently editable.
 
 ##### `model_schema: ModelSchema`
 A ForeignKey to the `ModelSchema` instance. The generated field will be added to this model's database table.
