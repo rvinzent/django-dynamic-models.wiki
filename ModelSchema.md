@@ -1,5 +1,4 @@
-## ModelSchema
-This models is the mechanism by which tables are dynamically added to the database. There is one field on the model: `name`.
+`ModelSchema` is the mechanism by which tables are dynamically added to the database. There is one field on the model: `name`.
 
 Create a new table by saving an instance of `ModelSchema`. The name of the generated Django model will be `CamelCased` and the table name will be generated sin a similar fashion to the naming strategy in Django. It will be prepended with the `app_label` and converted to `snake_case`.
 
