@@ -1,0 +1,1 @@
+Fields can be added to dynamic models by creating `FieldSchema` instances.
