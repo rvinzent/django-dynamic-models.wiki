@@ -25,4 +25,6 @@ car_year_field = FieldSchema.objects.create(model_schema=car_schema, name='year'
 # `as_model()` must be called again to regenerate the model class after a new field is added
 Car = car_schema.as_model()
 Car.objects.create(model='Camry', year=1997)
+
+assert Car.objects.filter(model='Camry').count() == 1
 ```
