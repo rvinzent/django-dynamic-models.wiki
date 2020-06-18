@@ -1,5 +1,7 @@
 There were a number of breaking changes in the `0.2.0` update. The `0.1.0`. documentation is available below.
 
+
+
 ## Installation
 
 Install `django-dynamic-model` from PyPi with:
