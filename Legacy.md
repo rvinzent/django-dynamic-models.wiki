@@ -4,8 +4,6 @@ There were a number of breaking changes in the `0.2.0` update. The `0.1.0`. docu
 
 It is not recommended to use this package for production or business critical data due to the potential for data loss in the early versions, and limited commitment to backwards compatibility pre-1.0.
 
-Please add any migration related discussion in issue [#22](https://github.com/rvinzent/django-dynamic-models/issues/22).
-
 ## Installation
 
 Install `django-dynamic-model` from PyPi with:
